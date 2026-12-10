@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yifei Xiong | Marketing & E-Commerce Growth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #F3EDE3;
+      --ink: #231F20;
+      --muted: #5C5552;
+      --accent: #9E3B33;
+      --border: #E2D9CC;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 28px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 1.35rem; letter-spacing: 0.02em; color: var(--ink); }
+    .nav-links { display: flex; gap: 24px; font-size: 0.92rem; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    /* Hero */
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem;
+      color: var(--accent); font-weight: 600; margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(2.6rem, 5vw, 3.8rem); line-height: 1.12; margin-bottom: 20px; }
+    .hero p { font-size: 1.1rem; color: var(--muted); max-width: 680px; margin-bottom: 28px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; color: var(--muted); }
+    .btn {
+      display: inline-block; background: var(--accent); color: #FAF7F2;
+      padding: 11px 22px; border-radius: 4px; font-size: 0.92rem; font-weight: 500;
+      margin-right: 12px; transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.9; text-decoration: none; }
+    .btn-outline {
+      display: inline-block; border: 1px solid var(--accent); color: var(--accent);
+      padding: 10px 20px; border-radius: 4px; font-size: 0.92rem; font-weight: 500;
+    }
+
+    /* Highlights Strip */
+    .metrics {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px; padding: 40px 0; border-bottom: 1px solid var(--border);
+    }
+    .metric-item h3 { font-size: 2.1rem; color: var(--accent); line-height: 1.1; }
+    .metric-item p { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+
+    /* Sections */
+    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    .section-title { font-size: 2rem; margin-bottom: 32px; display: flex; align-items: baseline; gap: 14px; }
+    .section-title span { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.82rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.1em; }
+
+    /* Experience Cards */
+    .exp-item { margin-bottom: 40px; }
+    .exp-item:last-child { margin-bottom: 0; }
+    .exp-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+    .exp-role { font-size: 1.45rem; color: var(--ink); }
+    .exp-date { font-size: 0.88rem; color: var(--accent); font-weight: 500; }
+    .exp-company { font-size: 0.95rem; color: var(--muted); font-weight: 500; margin-bottom: 14px; }
+    .exp-bullets { padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+    .exp-bullets li { margin-bottom: 10px; }
+    .exp-bullets strong { color: var(--ink); font-weight: 600; }
+
+    /* Education & Skills Grid */
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+    .card { background: var(--card); padding: 26px; border-radius: 6px; border: 1px solid var(--border); }
+    .card h3 { font-size: 1.35rem; margin-bottom: 6px; }
+    .card .sub { font-size: 0.88rem; color: var(--accent); margin-bottom: 10px; font-weight: 500; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .tag {
+      background: var(--bg); border: 1px solid var(--border); padding: 5px 12px;
+      border-radius: 20px; font-size: 0.82rem; color: var(--ink);
+    }
+
+    footer { padding: 44px 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand serif">Yifei Xiong · 熊艺菲</div>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow">Hong Kong · North America · E-Commerce & Brand Growth</div>
+      <h1>Bridging consumer insights with scalable digital commerce.</h1>
+      <p>
+        MSc in Marketing candidate at The University of Hong Kong (QS #11) with 4 years of academic and living experience in North America. Experienced in driving GMV growth, live-commerce operations, and data-backed brand campaigns across ByteDance, Kuaishou, and L'Oréal.
+      </p>
+      <div>
+        <a href="mailto:13269996677@163.com" class="btn">Get in Touch</a>
+        <a href="#experience" class="btn-outline">View Selected Work</a>
+      </div>
+    </header>
+
+    <div class="metrics">
+      <div class="metric-item">
+        <h3 class="serif">$2.59M</h3>
+        <p>Peak Daily GMV · TikTok Shop US Mega Sale</p>
+      </div>
+      <div class="metric-item">
+        <h3 class="serif">127%</h3>
+        <p>GMV Target Attainment · 17 KA Livestreams</p>
+      </div>
+      <div class="metric-item">
+        <h3 class="serif">+12%</h3>
+        <p>Checkout Conversion Lift · L'Oréal HR 618</p>
+      </div>
+      <div class="metric-item">
+        <h3 class="serif">3.9 / 4.0</h3>
+        <p>Cumulative GPA · H.L. Hooker Merit Scholar</p>
+      </div>
+    </div>
+
+    <section id="experience">
+      <h2 class="section-title serif">Internship Experience <span>01</span></h2>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role serif">TikTok Shop US — E-Commerce Operations Intern</div>
+          <div class="exp-date">May 2026 – Aug 2026</div>
+        </div>
+        <div class="exp-company">ByteDance</div>
+        <ul class="exp-bullets">
+          <li><strong>Studio Live Brand Campaigns (17 KA Livestreams):</strong> Designed a "KA Brand First + High Historical Synergy" merchant cold-start framework and a 10-day omnichannel warm-up matrix (teasers, backstage clips, CRM reactivation), achieving <strong>127% overall GMV target attainment</strong>.</li>
+          <li><strong>Live Execution & Funnel Optimization:</strong> Managed end-to-end BD, assortment planning, and cross-functional rehearsals across Los Angeles and New York sessions; dynamically adjusted product sequencing via real-time conversion metrics, propelling a flagship seller to <strong>$91.5K single-stream GMV</strong> (+$20.1K MoM) and US Fashion Top 10.</li>
+          <li><strong>DFYD Mid-Year Mega Sale (SS-Tier Project):</strong> Decomposed a $2.262M daily Fashion GMV target into pre-sale and live-sprint phases; segmented 100+ high-potential sellers (GPH > 1K), driving a <strong>+30% increase in campaign submissions</strong>, 95% fulfillment rate, and <strong>$2.594M peak daily GMV</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role serif">Beauty Category Operations Intern</div>
+          <div class="exp-date">Jan 2026 – Apr 2026</div>
+        </div>
+        <div class="exp-company">Kuaishou Technology</div>
+        <ul class="exp-bullets">
+          <li><strong>User Segmentation & Quantitative Research:</strong> Segmented beauty consumers into 4 behavioral tiers and collected <strong>917 valid survey responses</strong> alongside 30+ in-depth interviews; pinpointed feed homogenization and over-commercialization as key churn drivers for 21.6% of lapsed users, lifting tutorial/review content share by +15% and monthly watch time by <strong>+8%</strong>.</li>
+          <li><strong>Creator Supply & Seeding Strategy:</strong> Structured a tiered creator acquisition pipeline (target: 1,200 videos with 20% buffer), onboarding 10+ million-follower creators and 20+ mid-tier KOLs to deliver <strong>1,200+ high-quality videos</strong> in Month 1 (+12% niche content penetration).</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role serif">E-Commerce Intern — Helena Rubinstein</div>
+          <div class="exp-date">Apr 2025 – Sep 2025</div>
+        </div>
+        <div class="exp-company">L'Oréal Group</div>
+        <ul class="exp-bullets">
+          <li><strong>618 Competitive Pricing & Bundling:</strong> Benchmarked luxury peers (La Mer, SK-II, CPB) across Tmall promotions to structure the Powercell Duo hero bundle (RMB 2,390 net price + 130ml full-range GWP).</li>
+          <li><strong>PDP Conversion Rate Optimization:</strong> Diagnosed an add-to-cart to purchase drop-off (39% vs. 56% cream benchmark) via Sycm analytics and customer service logs; revamped above-the-fold visual hierarchy with transparent net pricing and countdown cues, lifting <strong>payment CVR by +12%</strong>.</li>
+          <li><strong>Inventory & Sales Execution:</strong> Managed 120% safety stock allocation across SKUs, delivering <strong>2,000+ sets sold (RMB 4.8M+ GMV, 133% target attainment)</strong> and +50% MoM category growth.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title serif">Education <span>02</span></h2>
+      <div class="two-col">
+        <div class="card">
+          <h3 class="serif">The University of Hong Kong</h3>
+          <div class="sub">MSc in Marketing · Sep 2026 – Jun 2027</div>
+          <p>QS World University Ranking #11. Focusing on digital marketing analytics, consumer behavior, and AI-driven commercial strategy.</p>
+        </div>
+        <div class="card">
+          <h3 class="serif">McMaster University</h3>
+          <div class="sub">Bachelor of Arts in Economics · Sep 2022 – Jun 2026</div>
+          <p><strong>GPA: 3.9 / 4.0</strong> · GRE: 331 (V: 161, Q: 170, AW: 4.5)<br>Recipient of the <strong>H.L. Hooker Merit Scholarship</strong> (sole recipient university-wide).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title serif">Capabilities & Toolkit <span>03</span></h2>
+      <div class="two-col">
+        <div class="card">
+          <h3 class="serif">Data & Analytics</h3>
+          <p>End-to-end commercial analysis, funnel diagnostics, and statistical modeling.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">R</span>
+            <span class="tag">Excel (Pivot / VLOOKUP)</span>
+            <span class="tag">Sycm (生意参谋)</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="serif">AI Workflows & Creative</h3>
+          <p>Designing agentic workflows and brand-aligned visual assets.</p>
+          <div class="tags">
+            <span class="tag">Coze Workflow</span>
+            <span class="tag">LLM Prompt Engineering</span>
+            <span class="tag">Model Fine-Tuning</span>
+            <span class="tag">Adobe Photoshop</span>
+            <span class="tag">Bilingual (EN / 中文)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p class="serif" style="font-size: 1.3rem; color: var(--ink); margin-bottom: 8px;">Yifei Xiong · 熊艺菲</p>
+      <p>Email: <a href="mailto:13269996677@163.com">13269996677@163.com</a> · Tel: +86 132 6999 6677</p>
+    </footer>
+  </div>
+</body>
+</html>
